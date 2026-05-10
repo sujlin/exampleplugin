@@ -1,0 +1,63 @@
+{
+  "scaffoldVersion": "0.4.1",
+  "name": "exampleplugin",
+  "displayName": "exampleplugin",
+  "version": "0.1.0",
+  "author": "JL",
+  "entryModule": "src.main_entry",
+  "sourceRoots": [
+    "src",
+    "ma3lib",
+    "vendor"
+  ],
+  "manualDependencies": [],
+  "externalDependencies": [],
+  "bundle": {
+    "entryMode": "inline"
+  },
+  "ma3": {
+    "pluginSubdir": "jl_exampleplugin",
+    "outputFile": "exampleplugin.lua",
+    "componentFileName": "exampleplugin.lua",
+    "componentFilePath": "jl_exampleplugin",
+    "installed": true,
+    "version": "auto",
+    "target": "internal",
+    "xmlMode": "installed",
+    "xmlFile": "exampleplugin.xml",
+    "luaFile": "exampleplugin.lua",
+    "dataVersion": "2.3.2.0"
+  },
+  "localOutput": "dist/exampleplugin.lua",
+  "xmlOutput": "dist/exampleplugin.xml",
+  "assets": {
+    "images": [
+      {
+        "name": "exampleplugin_Icon",
+        "file": "assets/images/plugin_icon.png",
+        "appearanceName": "exampleplugin Icon",
+        "useAsPluginAppearance": true,
+        "imageMode": "Crop",
+        "backColor": {
+          "r": 25,
+          "g": 25,
+          "b": 30,
+          "alpha": 255
+        }
+      },
+      {
+        "name": "exampleplugin_LockScreen",
+        "file": "assets/images/lock_screen.png",
+        "appearanceName": "exampleplugin Lock Screen",
+        "useAsPluginAppearance": false,
+        "imageMode": "Stretch",
+        "backColor": {
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "alpha": 255
+        }
+      }
+    ]
+  }
+}
